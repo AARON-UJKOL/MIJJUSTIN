@@ -1,0 +1,173 @@
+/* Reset général */
+•	{
+    Margin : 0 ;
+    Padding : 0 ;
+    Box-sizing : border-box ;
+    Font-family : ‘Arial’, sans-serif ;
+}
+
+/* Body */
+Body {
+    Background-color : Z#1a62cf ;
+    Color : #333 ;
+    Line-height : 1.6 ;
+}
+
+/* Header */
+Header {
+    Background-color : #4CAF50 ;
+    Color : white ;
+    Text-align : center ;
+    Padding : 30px 20px ;
+    Font-size : 2em ;
+    Font-weight : bold ;
+}
+
+/* Navigation */
+Nav {
+    Display : flex ;
+    Justify-content : center ;
+    Gap : 20px ;
+    Background-color : #333 ;
+    Flex-wrap : wrap ;
+}
+
+Nav a {
+    Color : white ;
+    Text-decoration : none ;
+    Padding : 14px 20px ;
+    Display : inline-block ;
+    Transition : 0.3s ;
+}
+
+Nav a :hover {
+    Background-color : #575757 ;
+    Border-radius : 5px ;
+}
+
+/* Section générale */
+Section {
+    Padding : 40px 20px ;
+    Max-width : 1000px ;
+    Margin : 30px auto ;
+    Background : white ;
+    Border-radius : 10px ;
+    Box-shadow : 0 5px 15px rgba(0,0,0,0.1) ;
+}
+
+/* Titres */
+H1, h2 {
+    Margin-bottom : 20px ;
+    Color : #4CAF50 ;
+}
+
+/* Paragraphes */
+P {
+    Margin-bottom : 15px ;
+}
+
+/* Biographie avec image à droite */
+.biographie {
+    Display : flex ;
+    Align-items : flex-start ;
+    Gap : 20px ;
+    Flex-wrap : wrap ;
+}
+
+.biographie img {
+    Max-width : 250px ;
+    Border-radius : 10px ;
+    Flex-shrink : 0 ;
+}
+
+/* Images en galerie */
+.images-container {
+    Display : flex ;
+    Flex-wrap : wrap ;
+    Gap : 15px ;
+    Justify-content : center ;
+    Margin-top : 20px ;
+}
+
+.images-container img {
+    Width : calc(33% - 10px) ;
+    Max-width : 250px ;
+    Border-radius : 10px ;
+    Object-fit : cover ;
+    Transition : transform 0.3s ;
+}
+
+.images-container img :hover {
+    Transform : scale(1.05) ;
+}
+
+/* Tableau */
+Table {
+    Width : 100% ;
+    Border-collapse : collapse ;
+    Margin-top : 20px ;
+}
+
+Table, th, td {
+    Border : 1px solid #333 ;
+}
+
+Th, td {
+    Padding : 10px ;
+    Text-align : center ;
+}
+
+/* Footer */
+Footer {
+    Text-align : center ;
+    Padding : 20px ;
+    Background-color : #333 ;
+    Color : white ;
+    Margin-top : 30px ;
+}
+
+/* Responsive */
+@media(max-width : 900px) {
+    .biographie {
+        Flex-direction : column ;
+        Align-items : center ;
+    }
+
+    .images-container img {
+        Width : 45% ;
+    }
+}
+
+@media(max-width : 600px) {
+    .images-container img {
+        Width : 100% ;
+    }
+
+    Nav {
+        Flex-direction : column ;
+    }
+}
+/* Centrer le bouton */
+.contact-container {
+    text-align: center; /* centre horizontalement le contenu */
+    margin-top: 30px;   /* espace au-dessus du bouton */
+  }
+  
+  /* Style du bouton */
+  .btn-contact {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #1E90FF;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    transition: background-color 0.3s, transform 0.2s;
+  }
+  
+  .btn-contact:hover {
+    background-color: #0d6efd;
+    transform: scale(1.05);
+    padding: 10px 20px
+    
+  }
